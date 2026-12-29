@@ -1,6 +1,6 @@
 cask "diffside" do
-  version "0.2.0"
-  sha256 "a77967712f42f6b63d575e9fa15fbcad8cbcc2dd73c3638b54d0ec271dc07e96"
+  version "0.3.0"
+  sha256 "470c758988d97ae1963cf84946f4fc5934c91e6a88f968ec6fbce9fb5a356a5a"
 
   url "https://github.com/denis-egaluev/diffside/releases/download/v#{version}/Diffside-#{version}-source.zip"
   name "Diffside"
